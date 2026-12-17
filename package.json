@@ -1,0 +1,8 @@
+{
+  "name": "marshgammon-mayhem",
+  "version": "2.4.0",
+  "private": true,
+  "description": "Unofficial, offline-first HIMYM-inspired pass-and-play party board game",
+  "scripts": {"test": "node --test tests/game.test.cjs"},
+  "engines": {"node": ">=18"}
+}
